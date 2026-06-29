@@ -1,0 +1,55 @@
+{
+  "name": "adb-axi",
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.1.1",
+  "description": "AXI-compliant adb CLI wrapper — token-efficient TOON output, device context, and contextual suggestions",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kunchenguid/adb-axi.git"
+  },
+  "keywords": [
+    "adb",
+    "android",
+    "cli",
+    "agent",
+    "axi",
+    "toon"
+  ],
+  "bin": {
+    "adb-axi": "./dist/bin/adb-axi.js"
+  },
+  "files": [
+    "dist",
+    "skills/adb-axi",
+    "LICENSE",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/bin/adb-axi.js",
+    "build:skill": "tsx scripts/build-skill.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev": "tsx bin/adb-axi.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@toon-format/toon": "^2.3.0",
+    "axi-sdk-js": "^0.1.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "prettier": "^3.8.3",
+    "tsx": "^4.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "yaml": "^2.9.0"
+  }
+}
