@@ -2,7 +2,7 @@
 name: adb-axi
 description: "Operate Android devices through the adb-axi CLI - list devices, run shell commands, stream logs, install APKs, and push/pull files. Use whenever a task touches Android Debug Bridge."
 user-invocable: false
-author: Kun Chen (kunchenguid)
+author: Bwarhness
 metadata:
   hermes:
     tags: [adb, android, mobile, debugging]

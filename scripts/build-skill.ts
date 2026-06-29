@@ -5,7 +5,7 @@ const SKILL_DESCRIPTION =
   "Operate Android devices through the adb-axi CLI - list devices, run shell commands, " +
   "stream logs, install APKs, and push/pull files. Use whenever a task touches Android Debug Bridge.";
 
-const SKILL_AUTHOR = "Kun Chen (kunchenguid)";
+const SKILL_AUTHOR = "Bwarhness";
 const HERMES_TAGS = ["adb", "android", "mobile", "debugging"];
 const HERMES_CATEGORY = "mobile";
 

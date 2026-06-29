@@ -6,7 +6,7 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/kunchenguid/adb-axi.git"
+    "url": "https://github.com/Bwarhness/adb-axi.git"
   },
   "keywords": [
     "adb",
