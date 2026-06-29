@@ -5,3 +5,4 @@ export declare function homeHeaderOutput(options: {
     homeDir?: string;
 }): Record<string, unknown>;
 export declare function renderOutput(output: Record<string, unknown>): string;
+export declare function renderError(message: string, code: string, suggestions?: string[]): string;

@@ -14,4 +14,10 @@ export function homeHeaderOutput(options) {
 export function renderOutput(output) {
     return encode(output);
 }
+export function renderError(message, code, suggestions = []) {
+    const obj = { error: message, code };
+    if (suggestions.length > 0)
+        obj.help = suggestions;
+    return renderOutput(obj);
+}
 //# sourceMappingURL=output.js.map

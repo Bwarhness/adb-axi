@@ -1,0 +1,66 @@
+npm notice
+npm notice 📦  adb-axi@0.1.0
+npm notice Tarball Contents
+npm notice 1.1kB LICENSE
+npm notice 1.9kB README.md
+npm notice 31B dist/bin/adb-axi.d.ts
+npm notice 101B dist/bin/adb-axi.js
+npm notice 170B dist/bin/adb-axi.js.map
+npm notice 11B dist/scripts/build-skill.d.ts
+npm notice 2.9kB dist/scripts/build-skill.js
+npm notice 972B dist/scripts/build-skill.js.map
+npm notice 677B dist/src/cli.d.ts
+npm notice 3.5kB dist/src/cli.js
+npm notice 3.0kB dist/src/cli.js.map
+npm notice 273B dist/src/commands/devices.d.ts
+npm notice 941B dist/src/commands/devices.js
+npm notice 802B dist/src/commands/devices.js.map
+npm notice 70B dist/src/commands/home.d.ts
+npm notice 1.8kB dist/src/commands/home.js
+npm notice 2.0kB dist/src/commands/home.js.map
+npm notice 399B dist/src/commands/install.d.ts
+npm notice 1.6kB dist/src/commands/install.js
+npm notice 1.5kB dist/src/commands/install.js.map
+npm notice 463B dist/src/commands/logcat.d.ts
+npm notice 2.3kB dist/src/commands/logcat.js
+npm notice 2.6kB dist/src/commands/logcat.js.map
+npm notice 399B dist/src/commands/pull.d.ts
+npm notice 967B dist/src/commands/pull.js
+npm notice 997B dist/src/commands/pull.js.map
+npm notice 377B dist/src/commands/push.d.ts
+npm notice 1.1kB dist/src/commands/push.js
+npm notice 1.1kB dist/src/commands/push.js.map
+npm notice 204B dist/src/commands/setup.d.ts
+npm notice 2.8kB dist/src/commands/setup.js
+npm notice 2.7kB dist/src/commands/setup.js.map
+npm notice 405B dist/src/commands/shell.d.ts
+npm notice 1.1kB dist/src/commands/shell.js
+npm notice 1.0kB dist/src/commands/shell.js.map
+npm notice 1.9kB dist/src/context.d.ts
+npm notice 5.6kB dist/src/context.js
+npm notice 5.0kB dist/src/context.js.map
+npm notice 11B dist/src/context.test.d.ts
+npm notice 1.8kB dist/src/context.test.js
+npm notice 1.9kB dist/src/context.test.js.map
+npm notice 606B dist/src/lib/adb.d.ts
+npm notice 1.8kB dist/src/lib/adb.js
+npm notice 1.8kB dist/src/lib/adb.js.map
+npm notice 191B dist/src/lib/format.d.ts
+npm notice 1.0kB dist/src/lib/format.js
+npm notice 1.3kB dist/src/lib/format.js.map
+npm notice 317B dist/src/lib/output.d.ts
+npm notice 555B dist/src/lib/output.js
+npm notice 682B dist/src/lib/output.js.map
+npm notice 1.2kB package.json
+npm notice 2.2kB skills/adb-axi/SKILL.md
+npm notice Tarball Details
+npm notice name: adb-axi
+npm notice version: 0.1.0
+npm notice filename: adb-axi-0.1.0.tgz
+npm notice package size: 19.3 kB
+npm notice unpacked size: 70.3 kB
+npm notice shasum: f71aa90007884ea9a609b274585486d109b76bef
+npm notice integrity: sha512-jVTkv+60MzLIk[...]PFa84aSAMp/xQ==
+npm notice total files: 52
+npm notice
+adb-axi-0.1.0.tgz

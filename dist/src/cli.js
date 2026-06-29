@@ -3,6 +3,8 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { runAxiCli } from "axi-sdk-js";
 import { resolveDevice, parseDeviceArgs } from "./context.js";
+import { AdbError } from "./lib/adb.js";
+import { renderError } from "./lib/output.js";
 import { homeCommand } from "./commands/home.js";
 import { devicesCommand, DEVICES_HELP } from "./commands/devices.js";
 import { shellCommand, SHELL_HELP } from "./commands/shell.js";
@@ -53,6 +55,15 @@ export async function main(options = {}) {
         home: homeCommand,
         commands: COMMANDS,
         getCommandHelp: (command) => COMMAND_HELP[command],
+        formatError: (error) => {
+            if (error instanceof AdbError) {
+                return { output: renderError(error.message, error.code, error.suggestions), exitCode: 1 };
+            }
+            if (error instanceof Error) {
+                return { output: renderError(error.message, "UNKNOWN"), exitCode: 1 };
+            }
+            return { output: renderError(String(error), "UNKNOWN"), exitCode: 1 };
+        },
     });
 }
 function withOptionalDeviceContext(handler) {
